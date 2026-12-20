@@ -1,4 +1,5 @@
-## Hi there 👋
+## Merhaba
+Ben Atilla Aydın Marmara Üniversitesi Bilgisayar Programcılığı öğrencisiyim. C++,Linux,Git,gömülü sistemler konusunda kendimi geliştiriyorum. Hedefim savunma sanayi konusunda Türkiyenin önde gelen şirketlerinden Baykar yazılımcı olmak.
 
 <!--
 **atilla-aydin/atilla-aydin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
